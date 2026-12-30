@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- rv 0.7.2 (was 0.6.0), whose [security updates](https://github.com/spinel-coop/rv/blob/main/CHANGELOG.md) cover its TLS and zip libraries. The next build of each app downloads it once.
+
+### Documentation
+
+- Ruby 4.1 works, on `scalingo-24` and `scalingo-26`. `pg` and `ffi` have no precompiled gems for it yet, so they are compiled during the build: the first one takes longer, then the gem cache keeps them. The stacks already ship what `pg` needs.
+
 ## [0.1.5] - 2026-11-17
 
 ### Fixed

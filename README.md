@@ -62,4 +62,5 @@ Build cache layout (under Scalingo's per-app cache dir): `apt/` (deb archives + 
 ## Notes
 
 - The `Aptfile` supports one package per line with optional apt-get flags (`libvips-tools --no-install-recommends`), comments, and blank lines. Custom repo (`:repo:`) lines are not supported.
+- Ruby 4.1 needs nokogiri 1.20 or later, and a Bundler that supports it in `Gemfile.lock` (`BUNDLED WITH`): 2.7.2 crashes on it. `pg` and `ffi` have no precompiled gems for Ruby 4.1 yet and are compiled during the build, which needs their `ruby` platform variants in `Gemfile.lock`.
 - The gem cache is cleared whenever the Ruby version changes (native extensions are built against a specific Ruby).
