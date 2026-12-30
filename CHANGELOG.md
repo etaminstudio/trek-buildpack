@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-31
+
 ### Changed
 
 - rv 0.7.2 (was 0.6.0), whose [security updates](https://github.com/spinel-coop/rv/blob/main/CHANGELOG.md) cover its TLS and zip libraries. The next build of each app downloads it once.
