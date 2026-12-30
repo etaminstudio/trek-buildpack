@@ -14,7 +14,7 @@ BP_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
 # Pinned tool versions. Bump deliberately; everything else is pinned by the
 # app itself (.ruby-version, .node-version / .tool-versions, packageManager).
-RV_VERSION="0.6.0"
+RV_VERSION="0.7.2"
 # Fallback when the app pins no Node version — mirrors the Scalingo ruby
 # buildpack default so unpinned apps keep building, with a loud warning.
 DEFAULT_NODE_VERSION="24.13.0"
